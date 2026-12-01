@@ -23,3 +23,7 @@ body {
     border-bottom: 0.1rem solid var(--color-border);
     padding: 1.6rem 0;
 }
+
+.btn--outline {
+    
+}
