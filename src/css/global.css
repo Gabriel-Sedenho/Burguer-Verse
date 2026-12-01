@@ -173,3 +173,10 @@ body {
   border-top: 0.1rem solid var(--color-border);
 }
 
+/*  Seção destaques */
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.4rem;
+}
