@@ -138,3 +138,24 @@ body {
   width: 100%;
   height: 40rem;
 }
+
+/* Cabeçalhos das seções */
+.section-header {
+  text-align: center;
+  max-width: 70rem;
+  margin: 0 auto 4rem auto;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  color: var(--color-text-main);
+  margin-bottom: 0.8rem;
+}
+
+.section-subtitle {
+  font-size: var(fs-nd);
+  color: var(--color-secondary);
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
