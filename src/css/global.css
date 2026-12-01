@@ -165,3 +165,11 @@ body {
   font-size: var(--fs-base);
   line-height: 1.6;
 }
+
+/* Seção de cardapio */
+
+.menu-section {
+  padding: 8rem 0;
+  border-top: 0.1rem solid var(--color-border);
+}
+
